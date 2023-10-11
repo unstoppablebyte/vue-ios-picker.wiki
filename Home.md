@@ -2,6 +2,9 @@
 
 A Ios style picker for Vue 3.
 
+## Usage
+Read the [documentation](https://github.com/unstoppablebyte/vue-ios-picker/wiki/Usage) for usage details.
+
 ## Any problem?
 
 > Please let me know.
