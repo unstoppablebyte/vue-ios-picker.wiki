@@ -31,7 +31,3 @@ comming soon
 | update               | selectedGroupIndex | the index from selected group |
 |                      | selectedItemIndex  | the selected item index from group list |
 |                      | selectedValue      | the selected item value |
-
-## Examples
-
-comming soon
