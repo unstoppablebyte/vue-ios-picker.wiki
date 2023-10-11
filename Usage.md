@@ -9,7 +9,7 @@ npm i -S vue3-ios-picker
 
 ```javascript
 // import and use
-import 'vue-ios-picker/dist/ios-picker.css';
+import 'vue3-ios-picker/dist/ios-picker.css';
 import IosPicker from 'vue-ios-picker';
 
 import YourComponent from './YourComponent.vue';
@@ -18,9 +18,8 @@ const app = createApp(YourComponent);
 app.use(IosPicker);
 ...
 // in your template
-<ios-picker ref="smoothPicker" :data="data" @update="onUpdateData(selectedGroupIndex, selectedListIndex, selectedValue)" />
+<ios-picker ref="ios-picker" :configuration="data" @update="onUpdateData(selectedGroupIndex, selectedListIndex, selectedValue)" />
 ```
-Or see: [example files](https://github.com/hiyali/vue-ios-picker/blob/gh-pages/example/gender/)
 
 ## props
 
@@ -37,4 +36,13 @@ Or see: [example files](https://github.com/hiyali/vue-ios-picker/blob/gh-pages/e
 | `data[i].divider`          | `Boolean`  | false         | If it is true, then `onClick` `list` `currentIndex` will be not used |
 | `data[i].text`             | `String`   | -             | Just used when `divider` is true |
 
+## events
+| name                 | arguments   | explain                         |
+| :------------------- | :---------- | :------------------------------ |
+| update               | selectedGroupIndex | the index from selected group |
+|                      | selectedItemIndex  | the selected item index from group list |
+|                      | selectedValue      | the selected item value |
+
 ## Examples
+
+comming soon
