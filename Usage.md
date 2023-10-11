@@ -1,4 +1,15 @@
-# Usage
+## Install
+
+npm
+```shell
+npm i -S vue-ios-picker
+```
+or yarn
+```shell
+yarn add vue-ios-picker
+```
+
+## Usage
 
 ```javascript
 // import and use
