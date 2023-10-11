@@ -2,11 +2,7 @@
 
 npm
 ```shell
-npm i -S vue-ios-picker
-```
-or yarn
-```shell
-yarn add vue-ios-picker
+npm i -S vue3-ios-picker
 ```
 
 ## Usage
