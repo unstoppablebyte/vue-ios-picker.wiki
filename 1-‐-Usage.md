@@ -33,6 +33,13 @@ app.use(IosPicker);
     {
         currentIndex: 0, // Current index of current group's list
         flex: 1, // Group weights in parent width 1..12
+        list: ['item 1', 'item 2'], // List of the group
+        onClick: function (currentGroupIndex, selectedItemIndex) {}, // Click event on the middle layer of this group, pass two arguments, this group index currentGroupIndex and selected item index selectedItemIndex of this group
+        textAlign: 'center', // left center or right in item block
+        className: 'some class name', // Your custom class name for this group
+        // DIVIDER
+        divider: true, // If it is true, then onClick, list, and currentIndex will be not used
+        text: 'Some text', // Just used when divider is true
     }
 ]
 ```
