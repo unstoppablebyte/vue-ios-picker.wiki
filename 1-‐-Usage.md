@@ -28,9 +28,13 @@ app.use(IosPicker);
 | `configuration`            | `Array`    | []            | IosPicker initial data configuration array of objects |
 
 ## simple array of objects
-`{
-    currentIndex: 0
-}`
+```
+[
+    {
+        currentIndex: 0
+    }
+]
+```
 
 ## events
 | name                 | arguments   | explain                         |
