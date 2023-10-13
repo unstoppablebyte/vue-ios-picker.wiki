@@ -27,11 +27,12 @@ app.use(IosPicker);
 | :------------------------- | :--------- | :------------ | :------------------------------- |
 | `configuration`            | `Array`    | []            | IosPicker initial data configuration array of objects |
 
-## simple array of objects
+## configuration
 ```
 [
     {
-        currentIndex: 0
+        currentIndex: 0, // Current index of current group's list
+        flex: 1, // Group weights in parent width 1..12
     }
 ]
 ```
