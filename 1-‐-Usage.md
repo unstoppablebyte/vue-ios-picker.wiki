@@ -50,3 +50,4 @@ app.use(IosPicker);
 | update               | selectedGroupIndex | the index from selected group |
 |                      | selectedItemIndex  | the selected item index from group list |
 |                      | selectedValue      | the selected item value |
+|                      | newConfiguration   | gives your configuration with updated currentIndex on the current group |
